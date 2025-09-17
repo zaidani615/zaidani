@@ -1,0 +1,10 @@
+* {
+  box-sizing: 20px;
+}
+
+.card-container {
+  background-color: rgb(102, 102, 202);
+  width: 200px;
+  height: 150px;
+  text-align: center;
+}
